@@ -1,0 +1,62 @@
+/* Shared style for Corio guide pages (same tokens as /corio/ landing). */
+:root{
+  --ivory:#F4EFE6; --ivory-2:#EDE6DA; --ink:#1A120C; --ink-2:#4A3B2E; --muted:#7A6A5A;
+  --molten:#C2561A; --molten-2:#FF9A4D; --line:rgba(26,18,12,.12);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ivory);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--molten)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:12px}
+.brand{font-weight:700;font-size:18px;text-decoration:none;color:var(--ink)}
+.pill{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:6px 10px;white-space:nowrap}
+.crumbs{font-size:13px;color:var(--muted);margin:4px 0 14px}
+.crumbs a{color:var(--muted)}
+h1{font-family:"New York","Iowan Old Style",Georgia,serif;font-weight:600;font-size:clamp(30px,7vw,46px);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px}
+h2{font-family:"New York","Iowan Old Style",Georgia,serif;font-weight:600;font-size:clamp(23px,5vw,28px);line-height:1.2;margin:40px 0 12px}
+h3{font-size:18px;margin:26px 0 8px}
+p,li{font-size:17px;line-height:1.6;color:var(--ink-2)}
+.lead{font-size:18px;color:var(--ink-2);margin:0 0 14px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 22px}
+.note{background:var(--ivory-2);border:1px solid var(--line);border-left:4px solid var(--molten-2);border-radius:14px;padding:14px 16px;margin:18px 0}
+.note p{margin:0;font-size:15px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:var(--ivory-2)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);line-height:1.4;color:var(--ink-2)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+.app{border-top:1px solid var(--line);padding-top:6px;margin-top:30px}
+.app h2{margin-top:22px}
+.tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);background:var(--ivory-2);border:1px solid var(--line);border-radius:999px;padding:4px 9px;margin:0 6px 6px 0}
+.tag.ours{background:var(--molten-2);border-color:var(--molten-2);color:var(--ink)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.pc div{background:var(--ivory-2);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.pc b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:4px 0}
+.pc ul{margin:0;padding-left:18px}
+.pc li{font-size:15px;line-height:1.5}
+.src{font-size:13px;color:var(--muted)}
+.src a{color:var(--muted)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--ivory);text-decoration:none;font-weight:600;font-size:16px;padding:14px 20px;border-radius:14px;margin:6px 0}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.cta svg{width:18px;height:18px;fill:currentColor}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{font-weight:600;font-size:17px;cursor:pointer;color:var(--ink)}
+details p{margin:8px 0 0}
+.more{display:grid;gap:10px;margin:14px 0}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--ivory-2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600}
+.more a span{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:2px}
+footer{margin-top:44px;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.6}
+footer a{color:var(--ink-2)}
+@media (max-width:560px){ .pc{grid-template-columns:1fr} p,li{font-size:16px} }
+/* Phone: tables become stacked cards (labels from data-label). */
+@media (max-width:620px){
+  .tablewrap{overflow:visible;background:transparent;border:0}
+  table.stack,table.stack tbody{display:block;min-width:0;width:100%}
+  table.stack thead{display:none}
+  table.stack tr{display:block;background:var(--ivory-2);border:1px solid var(--line);border-radius:14px;padding:6px 14px;margin:0 0 10px}
+  table.stack td{display:block;border:0;padding:6px 0}
+  table.stack td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  table.stack td:first-child{font-size:17px;padding-top:10px;border-bottom:1px solid var(--line)}
+}

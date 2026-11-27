@@ -70,7 +70,7 @@ dl.facts dd{margin:0;overflow-wrap:anywhere}
 .assets img{width:96px;height:96px;border-radius:22px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .assets div{flex:1 1 220px}
 .assets p{margin:0 0 6px}
-.placeholder{color:var(--muted);font-style:italic}
+.trailer{display:block;width:100%;max-width:240px;height:auto;aspect-ratio:886/1920;border-radius:14px;background:#000;margin:8px 0 10px}
 code{font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(255,255,255,.08);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
 footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;text-align:center}
 footer a{margin:0 10px}
@@ -163,9 +163,11 @@ footer a{margin:0 10px}
     </div>
     <div class="card">
       <h3>Trailer</h3>
-      <!-- Placeholder: owner to upload docs/store/preview/app-preview-886x1920.mp4 (8.3 MB) here as media/app-preview-886x1920.mp4, then turn this into a real link. -->
-      <p>Vertical app preview, 886&times;1920, MP4 (about 8.3&nbsp;MB).</p>
-      <p class="placeholder">Coming soon: <code>media/app-preview-886x1920.mp4</code></p>
+      <video class="trailer" src="preview.mp4" poster="img/en-01.jpg" width="886" height="1920" controls preload="none" playsinline>
+        <a href="preview.mp4">Watch the trailer (MP4)</a>
+      </video>
+      <p>Vertical app preview, 886&times;1920, 25&nbsp;s, MP4 (about 7&nbsp;MB).</p>
+      <p><a class="dl" href="preview.mp4" download="tower-defense-merge-trailer-886x1920.mp4">Download trailer (MP4)</a></p>
     </div>
   </div>
 </section>

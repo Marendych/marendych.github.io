@@ -2,6 +2,8 @@ OWNERDOMAIN=marendych.github.io
 ironsrc.com, 705003, DIRECT
 # Unity Ads (LevelPlay)
 unity.com, 163928463, DIRECT, 96cabb5fbdde37a7
+# Google AdMob (LevelPlay)
+google.com, pub-3199089009005423, DIRECT, f08c47fec0942fa0
 # ironSource Ads resellers
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
